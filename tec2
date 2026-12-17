@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ragu Balan | Technical Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 70px 20px;
+            background: #1e293b;
+        }
+        h1 { color: #38bdf8; }
+        section {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 25px;
+            background: #1e293b;
+            border-radius: 12px;
+        }
+        h2 { color: #38bdf8; }
+        a { color: #38bdf8; }
+        .project {
+            padding: 12px;
+            margin: 12px 0;
+            background: #334155;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ragu Balan R</h1>
+    <h3>Information Technology Student | AI & Software Enthusiast</h3>
+    <p>Welcome to my Technical Portfolio</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a final-year Information Technology student interested
+        in Software Development, Artificial Intelligence and
+        Generative AI. I enjoy learning new technologies and
+        developing practical projects.
+    </p>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+    <p>Python | Core Java Basics | SQL | HTML | CSS</p>
+    <p>Generative AI | NLP | TF-IDF | Git | GitHub</p>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="project">
+        <h3>AI Email Generator</h3>
+        <p>Python, Streamlit, Groq API and Generative AI.</p>
+        <p>An application that generates email content based on user requirements.</p>
+    </div>
+    <div class="project">
+        <h3>Fake Review & Spam Detection</h3>
+        <p>Python, Machine Learning, TF-IDF, Flask and SQLite.</p>
+        <p>A project that identifies suspicious reviews using text classification.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>GitHub: <a href="https://github.com/ragubalan146-crypto">My GitHub Profile</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/ragu-balan-r-296b6b2a3/">My LinkedIn Profile</a></p>
+</section>
+
+</body>
+</html>
